@@ -11,3 +11,7 @@ Glade is being used to prototype the window contents. The table graphic is gener
 One method of visualizing data using **pandas** and **seaborn** can be seen by running `python stats.py` in the _gui_ branch:
 
 ![image](https://user-images.githubusercontent.com/4408242/225032402-4a536141-2ef5-4fad-bb51-dab7890d8cae.png)
+
+-----
+
+These two implementations suffer from a segmentation fault sometimes when they are run using WSLg. If this thrust of the project continues, the cause of these errors would need to be investigated.
