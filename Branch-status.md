@@ -1,8 +1,8 @@
 Status of each branch as of <time datetime="2023-03-14">Pi Day 2023</time>:
 
 
-| branch                                | `python ante50.py`    | `pytest test_ante50.py`  |
-| ------------------------------------- | --------------------- | ------------------------ |
+| branch                             | `python ante50.py`    | `pytest test_ante50.py`  |
+| ---------------------------------- | --------------------- | ------------------------ |
 | _[main](../tree/main)_             | 🟨 _conditional fail_ | 🟩 8 pass                |
 | _[cs50](../tree/cs50)_             | 🟩 _runs_             | 🟨 1 fail*, 10 pass      |
 | _[gui](../tree/gui)_               | 🟥 AttrErr (l. 323)   | 🟥 1 error               |
